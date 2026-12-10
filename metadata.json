@@ -1,0 +1,6 @@
+{
+  "name": "FINDORA AI",
+  "description": "Autonomous multi-agent Lost & Found detective command center with multimodal matching, privacy redaction, and ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
